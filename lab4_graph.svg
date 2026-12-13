@@ -1,37 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
-<title id="title">Граф обработки заявок жильцов в управляющей компании</title>
-<desc id="desc">Направленные связи между жильцом, диспетчером, реестром заявок и управляющей компанией.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="855" viewBox="0 0 1500 855" role="img" aria-labelledby="title desc">
+<title id="title">Как заявка проходит через систему</title><desc id="desc">У каждой стрелки подписано содержимое потока; направления заданы в исходных CSV.</desc>
 <defs>
-<marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="context-stroke"/></marker>
-<style>text{font-family:Arial,sans-serif;fill:#172554}.edge{fill:none;stroke-width:2.4;marker-end:url(#arrow)}.node{stroke-width:2;rx:10}.label{font-size:14px;text-anchor:middle}.flow{font-size:12px;text-anchor:middle;fill:#334155}.legend{font-size:13px}</style>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}</style>
+<marker id="arrow-intake" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#2563eb"/></marker>
+<marker id="arrow-processing" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7c3aed"/></marker>
+<marker id="arrow-response" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#db5c32"/></marker>
 </defs>
-<rect width="1200" height="650" fill="#ffffff"/>
-<text x="40" y="42" font-size="24" font-weight="700">Граф обработки заявок жильцов в УК</text>
-<text x="40" y="68" font-size="14" fill="#475569">Рёбра и подписи построены из lab4_adjacency.csv и lab4_edges.csv</text>
-<path class="edge" d="M 270 338 C 330 255 420 255 478 338" stroke="#2563eb" marker-end="url(#arrow)"/>
-<text class="flow" x="374" y="273" paint-order="stroke" stroke="white" stroke-width="5">Адрес и описание проблемы</text>
-<path class="edge" d="M 478 362 C 420 445 330 445 270 362" stroke="#c2410c" marker-end="url(#arrow)"/>
-<text class="flow" x="374" y="435" paint-order="stroke" stroke="white" stroke-width="5">Номер и статус заявки</text>
-<path class="edge" d="M 575 338 C 635 255 725 255 783 338" stroke="#2563eb" marker-end="url(#arrow)"/>
-<text class="flow" x="679" y="273" paint-order="stroke" stroke="white" stroke-width="5">Карточка заявки и приоритет</text>
-<path class="edge" d="M 783 362 C 725 445 635 445 575 362" stroke="#16803c" marker-end="url(#arrow)"/>
-<text class="flow" x="679" y="435" paint-order="stroke" stroke="white" stroke-width="5">Очередь и статус заявки</text>
-<path class="edge" d="M 880 338 C 940 255 1030 255 1088 338" stroke="#2563eb" marker-end="url(#arrow)"/>
-<text class="flow" x="984" y="273" paint-order="stroke" stroke="white" stroke-width="5">Заявка в работу</text>
-<path class="edge" d="M 1088 362 C 1030 445 940 445 880 362" stroke="#16803c" marker-end="url(#arrow)"/>
-<text class="flow" x="984" y="435" paint-order="stroke" stroke="white" stroke-width="5">Назначение и результат</text>
-<rect class="node" x="95" y="320" width="180" height="60" fill="#ecfdf5" stroke="#16a34a"/>
-<text class="label" x="185" y="355" font-weight="700">Житель</text>
-<rect class="node" x="400" y="320" width="180" height="60" fill="#eff6ff" stroke="#2563eb"/>
-<text class="label" x="490" y="355" font-weight="700">Диспетчер</text>
-<rect class="node" x="705" y="320" width="180" height="60" fill="#fff7ed" stroke="#ea580c"/>
-<text class="label" x="795" y="355" font-weight="700">Реестр заявок</text>
-<rect class="node" x="1010" y="320" width="180" height="60" fill="#f8fafc" stroke="#64748b"/>
-<text class="label" x="1100" y="355" font-weight="700">Управляющая компания</text>
-<line x1="55" y1="600" x2="95" y2="600" stroke="#2563eb" stroke-width="3"/>
-<text class="legend" x="105" y="605">приём и регистрация</text>
-<line x1="300" y1="600" x2="340" y2="600" stroke="#16803c" stroke-width="3"/>
-<text class="legend" x="350" y="605">передача в работу и статус</text>
-<line x1="630" y1="600" x2="670" y2="600" stroke="#c2410c" stroke-width="3"/>
-<text class="legend" x="680" y="605">ответ жильцу</text>
+<rect width="1500" height="855" fill="#f3f6fc"/>
+<rect width="1500" height="155" fill="#15233b"/>
+<rect x="55" y="35" width="6" height="80" rx="3" fill="#35d3bd"/>
+<text x="82" y="53" font-size="15" fill="#9fe6dc" font-weight="600" text-anchor="start">ЛАБОРАТОРНАЯ 04  /  ГРАФ СВЯЗЕЙ И МАТРИЦА</text>
+<text x="82" y="96" font-size="31" fill="#ffffff" font-weight="700" text-anchor="start">Как заявка проходит через систему</text>
+<text x="82" y="129" font-size="17" fill="#d4deef" font-weight="400" text-anchor="start">У каждой стрелки подписано содержимое потока; направления заданы в исходных CSV.</text>
+<path d="M265 305 C265 234 500 234 500 305" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-intake)"/>
+<text x="382.5" y="210" font-size="18" fill="#2563eb" font-weight="400" text-anchor="middle">Адрес и описание проблемы</text>
+<path d="M630 305 C630 234 865 234 865 305" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-intake)"/>
+<text x="747.5" y="210" font-size="18" fill="#2563eb" font-weight="400" text-anchor="middle">Карточка заявки и приоритет</text>
+<path d="M995 305 C995 234 1230 234 1230 305" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-intake)"/>
+<text x="1112.5" y="210" font-size="18" fill="#2563eb" font-weight="400" text-anchor="middle">Заявка в работу</text>
+<path d="M1230 465 C1230 518 995 518 995 465" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrow-processing)"/>
+<text x="1112.5" y="545" font-size="18" fill="#7c3aed" font-weight="400" text-anchor="middle">Назначение и результат</text>
+<path d="M865 465 C865 518 630 518 630 465" fill="none" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrow-processing)"/>
+<text x="747.5" y="545" font-size="18" fill="#7c3aed" font-weight="400" text-anchor="middle">Очередь и статус заявки</text>
+<path d="M500 465 C500 518 265 518 265 465" fill="none" stroke="#db5c32" stroke-width="3" marker-end="url(#arrow-response)"/>
+<text x="382.5" y="545" font-size="18" fill="#db5c32" font-weight="400" text-anchor="middle">Номер и статус заявки</text>
+<rect x="70" y="305" width="260" height="160" rx="18" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="90" y="335" font-size="14" fill="#059669" font-weight="600" text-anchor="start">01  /  resident</text>
+<text x="90" y="371" font-size="25" fill="#15233b" font-weight="700" text-anchor="start">Житель</text>
+<text x="90" y="399" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Сообщает о проблеме</text>
+<text x="90" y="438" font-size="17" fill="#059669" font-weight="600" text-anchor="start">Вход 1   ·   Выход 1   ·   Всего 2</text>
+<rect x="435" y="305" width="260" height="160" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="455" y="335" font-size="14" fill="#2563eb" font-weight="600" text-anchor="start">02  /  dispatcher</text>
+<text x="455" y="371" font-size="25" fill="#15233b" font-weight="700" text-anchor="start">Диспетчер</text>
+<text x="455" y="399" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Принимает и уточняет</text>
+<text x="455" y="438" font-size="17" fill="#2563eb" font-weight="600" text-anchor="start">Вход 2   ·   Выход 2   ·   Всего 4</text>
+<rect x="800" y="305" width="260" height="160" rx="18" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="820" y="335" font-size="14" fill="#ea580c" font-weight="600" text-anchor="start">03  /  requests</text>
+<text x="820" y="371" font-size="25" fill="#15233b" font-weight="700" text-anchor="start">Реестр заявок</text>
+<text x="820" y="399" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Хранит карточку и статус</text>
+<text x="820" y="438" font-size="17" fill="#ea580c" font-weight="600" text-anchor="start">Вход 2   ·   Выход 2   ·   Всего 4</text>
+<rect x="1165" y="305" width="260" height="160" rx="18" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="1185" y="335" font-size="14" fill="#7c3aed" font-weight="600" text-anchor="start">04  /  uk</text>
+<text x="1185" y="371" font-size="25" fill="#15233b" font-weight="700" text-anchor="start">УК</text>
+<text x="1185" y="399" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Организует исполнение</text>
+<text x="1185" y="438" font-size="17" fill="#7c3aed" font-weight="600" text-anchor="start">Вход 1   ·   Выход 1   ·   Всего 2</text>
+<path d="M70 637 H102" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-intake)"/>
+<text x="115" y="642" font-size="16" fill="#334155" font-weight="400" text-anchor="start">Приём и передача заявки</text>
+<path d="M545 637 H577" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrow-processing)"/>
+<text x="590" y="642" font-size="16" fill="#334155" font-weight="400" text-anchor="start">Назначение и обновление статуса</text>
+<path d="M1020 637 H1052" stroke="#db5c32" stroke-width="3" marker-end="url(#arrow-response)"/>
+<text x="1065" y="642" font-size="16" fill="#334155" font-weight="400" text-anchor="start">Ответ жильцу</text>
+<rect x="55" y="675" width="1390" height="125" rx="18" fill="#ffffff" stroke="#dce4ef"/>
+<text x="80" y="710" font-size="16" fill="#2563eb" font-weight="600" text-anchor="start">ИСХОДНЫЙ ГРАФ: 4 ВЕРШИНЫ  ·  6 РЁБЕР  ·  МАРШРУТОВ ДОСТУПНО 2/2</text>
+<text x="80" y="748" font-size="23" fill="#15233b" font-weight="700" text-anchor="start">Критические вершины: Диспетчер, Реестр заявок, УК</text>
+<text x="80" y="778" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Критичность определена удалением вершины и проверкой двух обязательных маршрутов.</text>
+<text x="60" y="836" font-size="15" fill="#64748b" font-weight="400" text-anchor="start">Учебная модель: связи описывают обмен информацией. Реальная пропускная способность не измерена.</text>
 </svg>

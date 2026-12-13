@@ -1,4 +1,5 @@
 removed_node,intake_path,response_path,system_operational,result
+none,true,true,true,Исходная система работает
 dispatcher,false,false,false,Критическая точка отказа
 requests,false,false,false,Критическая точка отказа
 uk,false,false,false,Критическая точка отказа

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="920" viewBox="0 0 1500 920" role="img" aria-labelledby="title desc">
+<title id="title">Матрица и степени: расчёт виден целиком</title><desc id="desc">Строка — отправитель, столбец — получатель. Единица означает наличие направленной связи.</desc>
+<defs>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}</style>
+<marker id="arrow-intake" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#2563eb"/></marker>
+<marker id="arrow-processing" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7c3aed"/></marker>
+<marker id="arrow-response" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#db5c32"/></marker>
+</defs>
+<rect width="1500" height="920" fill="#f3f6fc"/>
+<rect width="1500" height="155" fill="#15233b"/>
+<rect x="55" y="35" width="6" height="80" rx="3" fill="#35d3bd"/>
+<text x="82" y="53" font-size="15" fill="#9fe6dc" font-weight="600" text-anchor="start">ЛАБОРАТОРНАЯ 04  /  ГРАФ СВЯЗЕЙ И МАТРИЦА</text>
+<text x="82" y="96" font-size="31" fill="#ffffff" font-weight="700" text-anchor="start">Матрица и степени: расчёт виден целиком</text>
+<text x="82" y="129" font-size="17" fill="#d4deef" font-weight="400" text-anchor="start">Строка — отправитель, столбец — получатель. Единица означает наличие направленной связи.</text>
+<rect x="55" y="185" width="670" height="575" rx="18" fill="#ffffff" stroke="#dce4ef"/>
+<rect x="750" y="185" width="695" height="575" rx="18" fill="#ffffff" stroke="#dce4ef"/>
+<text x="85" y="230" font-size="24" fill="#15233b" font-weight="700" text-anchor="start">01  Матрица смежности A</text>
+<text x="85" y="261" font-size="16" fill="#64748b" font-weight="400" text-anchor="start">Данные: lab4_adjacency.csv</text>
+<text x="365" y="310" font-size="22" fill="#334155" font-weight="600" text-anchor="middle">Ж</text>
+<text x="440" y="310" font-size="22" fill="#334155" font-weight="600" text-anchor="middle">Д</text>
+<text x="515" y="310" font-size="22" fill="#334155" font-weight="600" text-anchor="middle">Р</text>
+<text x="590" y="310" font-size="22" fill="#334155" font-weight="600" text-anchor="middle">У</text>
+<text x="306" y="386" font-size="18" fill="#334155" font-weight="400" text-anchor="end">Житель</text>
+<rect x="330" y="340" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="364" y="385" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<rect x="405" y="340" width="69" height="69" rx="11" fill="#2563eb"/>
+<text x="439" y="385" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<rect x="480" y="340" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="514" y="385" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<rect x="555" y="340" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="589" y="385" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<text x="306" y="461" font-size="18" fill="#334155" font-weight="400" text-anchor="end">Диспетчер</text>
+<rect x="330" y="415" width="69" height="69" rx="11" fill="#2563eb"/>
+<text x="364" y="460" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<rect x="405" y="415" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="439" y="460" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<rect x="480" y="415" width="69" height="69" rx="11" fill="#2563eb"/>
+<text x="514" y="460" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<rect x="555" y="415" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="589" y="460" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<text x="306" y="536" font-size="18" fill="#334155" font-weight="400" text-anchor="end">Реестр заявок</text>
+<rect x="330" y="490" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="364" y="535" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<rect x="405" y="490" width="69" height="69" rx="11" fill="#2563eb"/>
+<text x="439" y="535" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<rect x="480" y="490" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="514" y="535" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<rect x="555" y="490" width="69" height="69" rx="11" fill="#2563eb"/>
+<text x="589" y="535" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<text x="306" y="611" font-size="18" fill="#334155" font-weight="400" text-anchor="end">УК</text>
+<rect x="330" y="565" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="364" y="610" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<rect x="405" y="565" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="439" y="610" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<rect x="480" y="565" width="69" height="69" rx="11" fill="#2563eb"/>
+<text x="514" y="610" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<rect x="555" y="565" width="69" height="69" rx="11" fill="#edf2fa"/>
+<text x="589" y="610" font-size="25" fill="#718198" font-weight="600" text-anchor="middle">0</text>
+<text x="85" y="689" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Ж — житель · Д — диспетчер · Р — реестр · У — УК</text>
+<text x="85" y="723" font-size="17" fill="#64748b" font-weight="400" text-anchor="start">В таблице хранится направление, а не объём потока.</text>
+<text x="780" y="230" font-size="24" fill="#15233b" font-weight="700" text-anchor="start">02  Степени вершин</text>
+<text x="780" y="262" font-size="16" fill="#64748b" font-weight="400" text-anchor="start">Число входящих и исходящих связей</text>
+<text x="780" y="355" font-size="18" fill="#334155" font-weight="600" text-anchor="start">Житель</text>
+<rect x="1010" y="333" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="333" width="150.0" height="23" rx="6" fill="#0d9488"/>
+<text x="1170.0" y="351" font-size="18" fill="#0d9488" font-weight="600" text-anchor="start">1</text>
+<rect x="1010" y="365" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="365" width="150.0" height="23" rx="6" fill="#7c3aed"/>
+<text x="1170.0" y="383" font-size="18" fill="#7c3aed" font-weight="600" text-anchor="start">1</text>
+<text x="1360" y="367" font-size="19" fill="#15233b" font-weight="600" text-anchor="middle">Σ 2</text>
+<text x="780" y="446" font-size="18" fill="#334155" font-weight="600" text-anchor="start">Диспетчер</text>
+<rect x="1010" y="424" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="424" width="300.0" height="23" rx="6" fill="#0d9488"/>
+<text x="1320.0" y="442" font-size="18" fill="#0d9488" font-weight="600" text-anchor="start">2</text>
+<rect x="1010" y="456" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="456" width="300.0" height="23" rx="6" fill="#7c3aed"/>
+<text x="1320.0" y="474" font-size="18" fill="#7c3aed" font-weight="600" text-anchor="start">2</text>
+<text x="1360" y="458" font-size="19" fill="#15233b" font-weight="600" text-anchor="middle">Σ 4</text>
+<text x="780" y="537" font-size="18" fill="#334155" font-weight="600" text-anchor="start">Реестр заявок</text>
+<rect x="1010" y="515" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="515" width="300.0" height="23" rx="6" fill="#0d9488"/>
+<text x="1320.0" y="533" font-size="18" fill="#0d9488" font-weight="600" text-anchor="start">2</text>
+<rect x="1010" y="547" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="547" width="300.0" height="23" rx="6" fill="#7c3aed"/>
+<text x="1320.0" y="565" font-size="18" fill="#7c3aed" font-weight="600" text-anchor="start">2</text>
+<text x="1360" y="549" font-size="19" fill="#15233b" font-weight="600" text-anchor="middle">Σ 4</text>
+<text x="780" y="628" font-size="18" fill="#334155" font-weight="600" text-anchor="start">УК</text>
+<rect x="1010" y="606" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="606" width="150.0" height="23" rx="6" fill="#0d9488"/>
+<text x="1170.0" y="624" font-size="18" fill="#0d9488" font-weight="600" text-anchor="start">1</text>
+<rect x="1010" y="638" width="300" height="23" rx="6" fill="#edf2fa"/>
+<rect x="1010" y="638" width="150.0" height="23" rx="6" fill="#7c3aed"/>
+<text x="1170.0" y="656" font-size="18" fill="#7c3aed" font-weight="600" text-anchor="start">1</text>
+<text x="1360" y="640" font-size="19" fill="#15233b" font-weight="600" text-anchor="middle">Σ 2</text>
+<rect x="785" y="710" width="18" height="18" rx="4" fill="#0d9488"/>
+<text x="815" y="726" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Входящая степень</text>
+<rect x="1075" y="710" width="18" height="18" rx="4" fill="#7c3aed"/>
+<text x="1105" y="726" font-size="17" fill="#475569" font-weight="400" text-anchor="start">Исходящая степень</text>
+<rect x="55" y="790" width="1390" height="95" rx="18" fill="#e7f2ef"/>
+<text x="80" y="829" font-size="23" fill="#115e59" font-weight="700" text-anchor="start">Проверка суммы: входы = 6; выходы = 6; рёбра = 6.</text>
+<text x="80" y="862" font-size="18" fill="#235f58" font-weight="400" text-anchor="start">Высокая степень показывает число связей. Точку отказа доказывает отдельный тест удаления вершины.</text>
+</svg>
